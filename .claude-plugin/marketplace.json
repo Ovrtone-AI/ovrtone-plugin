@@ -1,0 +1,11 @@
+{
+  "name": "ovrtone",
+  "owner": { "name": "Ovrtone", "email": "hello@ovrtone.xyz" },
+  "plugins": [
+    {
+      "name": "ovrtone",
+      "source": "./",
+      "description": "Edit AI-sounding prose so it reads like a careful person wrote it, with every fact kept."
+    }
+  ]
+}

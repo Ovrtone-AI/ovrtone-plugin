@@ -1,0 +1,22 @@
+{
+  "name": "ovrtone",
+  "version": "0.1.0",
+  "description": "Edit AI-sounding prose so it reads like a careful person wrote it, with every fact kept. Pairs a writing skill with the Ovrtone rewrite model.",
+  "author": {
+    "name": "Ovrtone",
+    "email": "hello@ovrtone.xyz",
+    "url": "https://ovrtone.xyz"
+  },
+  "homepage": "https://ovrtone.xyz",
+  "repository": "https://github.com/ovrtone-ai/ovrtone-plugin",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "editing",
+    "humanizer",
+    "prose"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://ovrtone.xyz/privacy",
+  "termsOfServiceUrl": "https://ovrtone.xyz/terms"
+}
