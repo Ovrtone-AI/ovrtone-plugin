@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ovrtone": {
+      "type": "http",
+      "url": "https://api.ovrtone.xyz/mcp"
+    }
+  }
+}
