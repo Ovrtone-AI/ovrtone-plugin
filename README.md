@@ -9,16 +9,9 @@ The plugin adds two things to Claude:
 
 The model's output is a suggestion, and Claude is the editor. That split is why the plugin does better than the connector alone. On its own, the model tends to merge sentences and swap a specific word for a vaguer one. With the skill, Claude catches those changes.
 
-## Install
+## Get started
 
-In Claude, add the plugin from the directory, or from this repository:
-
-```
-claude plugin marketplace add ovrtone-ai/ovrtone-plugin
-claude plugin install ovrtone@ovrtone
-```
-
-The first time Claude calls Ovrtone, you'll sign in at ovrtone.xyz. Rewrites use credits from your Ovrtone plan, one credit per word sent.
+Add Ovrtone from the Claude directory. The first time Claude calls Ovrtone, you'll sign in at ovrtone.xyz. Rewrites use credits from your Ovrtone plan, one credit per word sent.
 
 ## Use
 
@@ -30,9 +23,7 @@ The skill runs on its own when a request fits. You get back the finished text, w
 
 ## What's in here
 
-- `skills/ovrtone/SKILL.md`: the editing workflow and the review checklist
-- `skills/ovrtone/references/ai-tells.md`: the patterns to remove, based in part on [blader/humanizer](https://github.com/blader/humanizer)
-- `.mcp.json`: the Ovrtone connector at `https://api.ovrtone.xyz/mcp`
+The plugin has one skill, with the editing workflow and the review checklist, and a reference list of AI writing patterns to remove. That list draws in part on [blader/humanizer](https://github.com/blader/humanizer). The plugin also connects Claude to Ovrtone's server at https://api.ovrtone.xyz/mcp.
 
 ## Privacy
 
