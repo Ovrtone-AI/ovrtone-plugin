@@ -1,6 +1,6 @@
 # AI tells to remove
 
-Patterns that make prose read as machine-written. Fix them in the pre-edit, and make sure no Ovrtone suggestion brings them back. This list draws on [blader/humanizer](https://github.com/blader/humanizer) (MIT) and Wikipedia's "Signs of AI writing", plus what we learned editing tutorials with Ovrtone.
+Patterns that make prose read as machine-written. Fix them in the pre-edit, and make sure no Ovrtone suggestion brings them back. This list draws on the open-source humanizer skill by blader (MIT license) and Wikipedia's "Signs of AI writing", plus what we learned editing tutorials with Ovrtone.
 
 Never fix a tell by changing what the text claims. If removing a phrase would lose a fact or a qualifier, rewrite around it.
 
