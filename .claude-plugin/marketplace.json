@@ -8,8 +8,8 @@
     {
       "name": "ovrtone",
       "source": "./",
-      "description": "Edit AI-sounding prose so it reads like a careful person wrote it, with every fact kept."
+      "description": "Make your AI generate human-like text. Use it for blog posts, emails, newsletters, docs and social posts to make them sound like a person wrote them."
     }
   ],
-  "description": "Ovrtone's writing plugin for Claude."
+  "description": "Ovrtone's AI humanizer plugin."
 }

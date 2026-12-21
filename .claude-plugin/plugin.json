@@ -1,7 +1,7 @@
 {
   "name": "ovrtone",
-  "version": "0.1.3",
-  "description": "Edit AI-sounding writing so it reads like a careful person wrote it. Ovrtone's rewrite model suggests natural phrasing, and Claude keeps only what's clearer, with every fact intact.",
+  "version": "0.1.4",
+  "description": "Make your AI generate human-like text. Use it for blog posts, emails, newsletters, docs and social posts to make them sound like a person wrote them.",
   "author": {
     "name": "Ovrtone",
     "email": "hello@ovrtone.xyz",
