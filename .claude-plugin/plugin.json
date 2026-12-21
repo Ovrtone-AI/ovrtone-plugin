@@ -1,7 +1,6 @@
 {
   "name": "ovrtone",
-  "displayName": "Ovrtone",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Edit AI-sounding writing so it reads like a careful person wrote it. Ovrtone's rewrite model suggests natural phrasing, and Claude keeps only what's clearer, with every fact intact.",
   "author": {
     "name": "Ovrtone",
