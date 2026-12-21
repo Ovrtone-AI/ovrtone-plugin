@@ -1,7 +1,8 @@
 {
   "name": "ovrtone",
-  "version": "0.1.0",
-  "description": "Edit AI-sounding prose so it reads like a careful person wrote it, with every fact kept. Pairs a writing skill with the Ovrtone rewrite model.",
+  "displayName": "Ovrtone",
+  "version": "0.1.1",
+  "description": "Edit AI-sounding writing so it reads like a careful person wrote it. Ovrtone's rewrite model suggests natural phrasing, and Claude keeps only what's clearer, with every fact intact.",
   "author": {
     "name": "Ovrtone",
     "email": "hello@ovrtone.xyz",
@@ -14,9 +15,14 @@
     "writing",
     "editing",
     "humanizer",
-    "prose"
+    "prose",
+    "copywriting",
+    "blog",
+    "documentation"
   ],
-  "icon": ".claude-plugin/icon.png",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://ovrtone.xyz/connect",
+  "supportUrl": "https://ovrtone.xyz/connect",
   "privacyPolicyUrl": "https://ovrtone.xyz/privacy",
   "termsOfServiceUrl": "https://ovrtone.xyz/terms"
 }
