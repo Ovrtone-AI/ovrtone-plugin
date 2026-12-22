@@ -30,7 +30,7 @@ Ovrtone makes your AI write like a person. It runs its own rewrite model, traine
 
 ## How it works
 
-Two models work on your text. Claude takes out the AI writing patterns, using the [blader/humanizer](https://github.com/blader/humanizer) skill. Ovrtone's own model, trained on human writing, rewrites each paragraph. Claude then writes the final version and checks it against your original.
+Two models work on your text. Claude takes out the AI writing patterns, using the [blader/humanizer](https://github.com/blader/humanizer) skill. Ovrtone's own model, trained on human writing, suggests another wording for each paragraph. Claude then writes the final version from the best of both and checks it against your original.
 
 ## What you need
 
