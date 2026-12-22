@@ -24,17 +24,17 @@ Ovrtone makes your AI write like a person. It runs its own rewrite model, traine
 
 ## What's included
 
-**Ovrtone skill.** The writing rules and editing workflow your AI follows when you ask for writing that should sound human.
+**Ovrtone skill.** Tells your AI when to use Ovrtone and what to send it.
 
-**Ovrtone connector.** Connects your AI to Ovrtone's rewrite model at https://api.ovrtone.xyz/mcp. Its tools rewrite up to 20 paragraphs at a time, check whether the model is ready, and show your remaining credits.
+**Ovrtone connector.** Connects your AI to Ovrtone's rewrite model at https://api.ovrtone.xyz/mcp. Its tools rewrite a whole draft at once, check whether the model is ready, and show your remaining credits.
 
 ## How it works
 
-Ovrtone runs its own rewrite model, trained on human writing. The list of AI writing patterns the skill removes draws in part on [blader/humanizer](https://github.com/blader/humanizer).
+Two models work on your text. Claude takes out the AI writing patterns, using the [blader/humanizer](https://github.com/blader/humanizer) skill. Ovrtone's own model, trained on human writing, suggests another wording for each paragraph. Claude then writes the final version from the best of both and checks it against your original.
 
 ## What you need
 
-An Ovrtone account and a monthly plan from [ovrtone.xyz](https://ovrtone.xyz). You sign in with Google, GitHub or an email link the first time your AI connects to Ovrtone. One credit covers one word sent. If a rewrite falls back to your original, those words are refunded.
+An Ovrtone account and a monthly plan from [ovrtone.xyz](https://ovrtone.xyz). You sign in with Google, GitHub or an email link the first time your AI connects to Ovrtone. One credit covers one word sent. If a rewrite fails, its credits are refunded.
 
 ## Privacy
 
