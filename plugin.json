@@ -17,9 +17,9 @@
       "interface": {
         "displayName": "Ovrtone - AI Humanizer",
         "shortDescription": "Make AI writing sound human",
-        "longDescription": "Make it human. If you write with AI, you probably spend a lot of time fixing how it sounds. Ovrtone does that for you. Give it an email, a blog post, a report or any piece of writing, and you get back a version that feels human.\n\nOvrtone runs on our own custom model, trained on real human writing. Ask for a rewrite of existing text or have your AI write something new and let Ovrtone do the final pass.\n\nWhat you can use it for:\n- Blog posts and articles - make them sound like you wrote them\n- Emails and newsletters - write in a casual or professional tone\n- Docs and tutorials - make them easier to follow\n- Product updates and LinkedIn posts - remove the AI-sounding phrases\n\nTo use Ovrtone, you need an account with an active plan.",
+        "longDescription": "Make it human. If you write with AI, you probably spend a lot of time fixing how it sounds. Ovrtone does that for you. Give it an email, a blog post, a report or any piece of writing, and you get back a version that feels human.\n\nOvrtone runs on our own custom model, trained on real human writing. Ask for a rewrite of existing text or have your AI write something new and let Ovrtone do the final pass.\n\nWhat you can use it for:\n- Blog posts and articles - make them sound like you wrote them\n- Emails and newsletters - write in a casual or professional tone\n- Docs and tutorials - make them easier to follow\n- Product updates and LinkedIn posts - remove the AI-sounding phrases\n\nTo use Ovrtone, you need an account.",
         "developerName": "Ovrtone",
-        "category": "Productivity",
+        "category": "Creativity",
         "capabilities": ["Rewrite text", "Adjust tone"],
         "websiteURL": "https://ovrtone.xyz",
         "supportURL": "https://ovrtone.xyz/terms",
