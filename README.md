@@ -43,3 +43,7 @@ Ovrtone saves each rewrite's input and output to your history so you can look ba
 ## Support
 
 Email hello@ovrtone.xyz.
+
+## Submitting to OpenAI
+
+`plugin.json` and `mcp.json` at the root are for ChatGPT and Codex. `.claude-plugin/` and `.mcp.json` are for Claude. Both use the same skill. Run `scripts/build-openai-zip.sh` and upload the ZIP it makes, not the whole repo.
