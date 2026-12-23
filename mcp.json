@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "ovrtone": {
+      "type": "streamable-http",
+      "url": "https://api.ovrtone.xyz/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://api.ovrtone.xyz/authorize",
+            "tokenUrl": "https://api.ovrtone.xyz/oauth/token",
+            "client": { "mode": "cimd" }
+          }
+        }
+      }
+    }
+  }
+}
