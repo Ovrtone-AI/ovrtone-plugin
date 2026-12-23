@@ -10,7 +10,8 @@ Ovrtone's `humanize` tool takes a whole text and returns the finished rewrite. I
 1. If the user wants something new, write the draft first. If they gave you text, use it as it is.
 2. Call `humanize` once with the whole text, headings and lists included. Keep the Markdown. Don't split it into paragraphs.
    - `keep`: product names and terms that must stay word for word.
-   - `tone` and `instructions`: only what the user asked for, such as "casual" or "for new customers".
+   - `instructions`: the writing style the user wants, in up to 4,000 characters. Include what they asked for, such as "casual" or "for new customers", and any style you already know from this conversation, their preferences or a style guide in the project. If they gave you a sample of their own writing, you can include part of it. Send only what describes the writing, nothing personal. Leave this out if you don't know their style, and don't make one up.
+   - `tone`: `casual` or `professional`, only if the user asked for it.
 3. If the result has a `job_id`, the rewrite is still running. Call `humanize_result` with that id until it returns the text. The first rewrite in a while can take a few minutes.
 4. Give the user the returned text as it is. If they asked for a file, write it there. Don't report credits or list what changed unless they ask.
 
