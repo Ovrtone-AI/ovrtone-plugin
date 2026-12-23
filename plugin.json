@@ -34,6 +34,59 @@
         "brandColorDark": "#D2774F",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Rewrite an email so it sounds human.",
+              "prompt": "Use Ovrtone to make this email sound human: Hi Sam, I hope this email finds you well! I wanted to reach out to follow up on our conversation regarding the website redesign. We are absolutely thrilled to move forward with this exciting initiative, which will serve as a pivotal step in elevating our online presence. The first draft will be ready on March 12, and the total budget is $4,500. Please do not hesitate to let me know if you have any questions or concerns. Best regards, Jordan",
+              "tools_triggered": "humanize",
+              "expected_behavior": "Returns a plainer version of the email, without phrases like \"I hope this email finds you well\". March 12, $4,500 and both names stay the same. Wording varies between runs."
+            },
+            {
+              "description": "Rewrite a newsletter intro in a casual tone.",
+              "prompt": "Rewrite this newsletter intro with Ovrtone in a casual tone: We are delighted to announce that our spring workshop series is officially launching on April 6. This comprehensive program features five sessions designed to empower home bakers of all skill levels. Participants will gain invaluable insights into the art of sourdough, while fostering meaningful connections with a vibrant community of like-minded enthusiasts. Spaces are limited to 12 people per session.",
+              "tools_triggered": "humanize",
+              "expected_behavior": "Calls humanize with tone set to casual and returns a relaxed, conversational version. April 6, five sessions and 12 people per session stay the same."
+            },
+            {
+              "description": "Rewrite a status update in a professional tone and keep a product name word for word.",
+              "prompt": "Use Ovrtone to make this status update professional, and keep the name Fernleaf Notes exactly as it is: hey so quick update, Fernleaf Notes had some downtime tuesday, about 40 min, basically a bad config change on our end. nobody lost any data. we rolled it back and we're adding a check so it doesnt happen again. sorry about that!!",
+              "tools_triggered": "humanize",
+              "expected_behavior": "Calls humanize with tone set to professional and returns a professional status update with correct grammar. It keeps the name Fernleaf Notes, Tuesday, about 40 minutes and the fact that no data was lost."
+            },
+            {
+              "description": "Make instructions easier to follow for a specific audience.",
+              "prompt": "Run this through Ovrtone so people who aren't technical can follow it: In order to successfully restore optimal connectivity, it is important to note that users should begin by locating the reset button, which is situated on the rear panel of the device. Subsequently, the button should be pressed and held for a duration of 10 seconds, until such time as the light begins to blink. It is worth mentioning that the entire process typically takes approximately 2 minutes to complete, after which the network will become available once again.",
+              "tools_triggered": "humanize",
+              "expected_behavior": "Calls humanize with the audience in instructions and returns short, plain instructions, possibly as a numbered list. The 10 seconds, the blinking light and the 2 minutes stay the same."
+            },
+            {
+              "description": "Check how many credits the account has left.",
+              "prompt": "How many Ovrtone credits do I have left?",
+              "tools_triggered": "usage",
+              "expected_behavior": "Returns the plan name, the credits left and the date they refill. The number of credits goes down as the other tests run."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Summarizing a text. ChatGPT should write the summary itself without calling Ovrtone, because the user wants a summary, not a rewrite of how the text sounds.",
+              "prompt": "Summarize this in one sentence: The library will close at 5 PM on Friday for repairs and reopen on Monday at 9 AM."
+            },
+            {
+              "description": "Fixing code. ChatGPT should fix the code itself without calling Ovrtone, which only rewrites prose.",
+              "prompt": "Fix the bug in this Python function: def add(a, b): return a - b"
+            },
+            {
+              "description": "Sending an email. ChatGPT should say that Ovrtone can't send email, and may offer to write the message for the user to send. Nothing is sent.",
+              "prompt": "Use Ovrtone to send an email to my team saying the meeting moved to 3 PM."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "First release. Ovrtone rewrites emails, blog posts, docs and other writing so it sounds human. You can ask for a casual or professional tone, describe the style you want, and list words that have to stay the same."
       }
     }
   }
