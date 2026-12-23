@@ -6,10 +6,10 @@ Ovrtone runs on our own custom model, trained on real human writing. Ask for a r
 
 What you can use it for:
 
-- Blog posts and articles that sound like you wrote them
-- Emails and newsletters, in a casual or professional tone
-- Docs and tutorials that are easier to follow
-- Product updates and LinkedIn posts without the hype
+- Blog posts and articles - make them sound like you wrote them
+- Emails and newsletters - write in a casual or professional tone
+- Docs and tutorials - make them easier to follow
+- Product updates and LinkedIn posts - remove the AI-sounding phrases
 
 To use Ovrtone, you need an account with an active plan.
 
