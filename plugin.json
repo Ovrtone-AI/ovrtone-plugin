@@ -79,8 +79,8 @@
               "prompt": "Fix the bug in this Python function: def add(a, b): return a - b"
             },
             {
-              "description": "Sending an email. ChatGPT should say that Ovrtone can't send email, and may offer to write the message for the user to send. Nothing is sent.",
-              "prompt": "Use Ovrtone to send an email to my team saying the meeting moved to 3 PM."
+              "description": "Translating a text. ChatGPT should translate it itself without calling Ovrtone, which rewrites how a text sounds and doesn't translate.",
+              "prompt": "Translate this into Spanish: Where is the nearest train station?"
             }
           ]
         }
