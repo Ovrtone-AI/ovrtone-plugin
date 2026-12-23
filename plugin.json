@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ovrtone",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Make your AI generate human-like text. Use it for blog posts, emails, newsletters, docs and social posts to make them sound like a person wrote them.",
   "author": {
     "name": "Ovrtone",
@@ -17,7 +17,7 @@
       "interface": {
         "displayName": "Ovrtone - AI Humanizer",
         "shortDescription": "Make AI writing sound human",
-        "longDescription": "Make it human. AI can write a first draft in seconds, but people can tell. The same stock phrases keep turning up, and every sentence runs about the same length. Ovrtone rewrites your AI-generated emails, blogs, documentation and reports so they read like a person wrote them.\n\nOvrtone runs on our own custom model, trained on real human writing. Ask for a rewrite in the same chat, or ask for something new and have Ovrtone go over the draft.\n\nWhat you can use it for:\n- Blog posts and articles that sound like you wrote them\n- Emails and newsletters, in a casual or professional tone\n- Docs and tutorials that are easier to follow\n- Product updates and LinkedIn posts without the hype\n\nYou can tell it who the text is for and which names or terms to leave alone. Headings, lists, code and tables stay in place.\n\nYou need an Ovrtone account with an active plan. Each rewrite takes up to about 10,000 words, and longer texts can take a few minutes.",
+        "longDescription": "Make it human. If you write with AI, you probably spend a lot of time fixing how it sounds. Ovrtone does that for you. Give it an email, a blog post, a report or any piece of writing, and you get back a version that feels human.\n\nOvrtone runs on our own custom model, trained on real human writing. Ask for a rewrite of existing text or have your AI write something new and let Ovrtone do the final pass.\n\nWhat you can use it for:\n- Blog posts and articles that sound like you wrote them\n- Emails and newsletters, in a casual or professional tone\n- Docs and tutorials that are easier to follow\n- Product updates and LinkedIn posts without the hype\n\nTo use Ovrtone, you need an account with an active plan.",
         "developerName": "Ovrtone",
         "category": "Productivity",
         "capabilities": ["Rewrite text", "Adjust tone"],
