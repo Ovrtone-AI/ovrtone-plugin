@@ -8,7 +8,7 @@
     {
       "name": "ovrtone",
       "source": "./",
-      "description": "Make your AI generate human-like text. Use it for blog posts, emails, newsletters, docs and social posts to make them sound like a person wrote them."
+      "description": "Make AI writing sound human"
     }
   ],
   "description": "Ovrtone's AI humanizer plugin."

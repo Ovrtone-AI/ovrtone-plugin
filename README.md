@@ -11,6 +11,12 @@ What you can use it for:
 - Docs and tutorials - make them easier to follow
 - Product updates and LinkedIn posts - remove the AI-sounding phrases
 
+Try asking:
+
+- "Rewrite this newsletter with Ovrtone in a casual tone."
+- "Write a blog post about our new pricing page with Ovrtone so it sounds like a person wrote it."
+- "Turn these release notes into a LinkedIn post that doesn't sound like AI."
+
 To use Ovrtone, you need an account with an active plan.
 
 ## Privacy and support
