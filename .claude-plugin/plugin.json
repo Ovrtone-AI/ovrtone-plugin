@@ -1,7 +1,7 @@
 {
   "name": "ovrtone",
-  "version": "0.2.1",
-  "description": "Make your AI generate human-like text. Use it for blog posts, emails, newsletters, docs and social posts to make them sound like a person wrote them.",
+  "version": "0.2.2",
+  "description": "Make AI writing sound human",
   "author": {
     "name": "Ovrtone",
     "email": "hello@ovrtone.xyz",
