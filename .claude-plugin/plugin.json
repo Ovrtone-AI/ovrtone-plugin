@@ -1,6 +1,7 @@
 {
   "name": "ovrtone",
-  "version": "0.2.2",
+  "displayName": "Ovrtone - AI Humanizer",
+  "version": "0.2.3",
   "description": "Make AI writing sound human",
   "author": {
     "name": "Ovrtone",
